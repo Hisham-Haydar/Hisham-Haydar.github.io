@@ -40,7 +40,7 @@ I also use R, SQL, MATLAB, Biogeme, EViews, IBM SPSS, Tableau, Git, GitHub and L
 ## Research papers
 
 - [Unequal Job Opportunities and Well-Being Inequality: A Latent-Jobs Structural Decomposition](/research/#job-market-paper) — Sole-authored job market paper, work in progress.
-- [Decomposing Indexation and Tax Reform: Evidence from Luxembourg’s 2025 Tax-Benefit Package](/research/#luxembourg-policy-research) — Work in progress with Nizamul Islam.
+- [Decomposing Indexation and Tax Reform: Evidence from Luxembourg’s 2025 Tax-Benefit Package](/research/#luxembourg-policy-research) — Work in progress with Nizamul Islam. In our simulations, raising all income tax thresholds by the same percentage accounts for about three-quarters of the tax cut from the bracket reform.
 - [Jobs and Well-Being Measurement](/research/#welfare-measurement) — Work in progress with François Maniquet.
 
 ## Selected Presentations
@@ -58,7 +58,7 @@ At Mari State University I have taught advanced econometrics, data analysis in P
 
 ## Training and professional activities
 
-- *Discrete Choice Analysis: Predicting Individual Behavior and Market Demand*, EPFL, Lausanne, February 2024. Intensive course with Moshe Ben-Akiva and Michel Bierlaire.
+- *Discrete Choice Analysis: Predicting Individual Behavior and Market Demand*, EPFL, Lausanne, January 2025. Intensive course with Moshe Ben-Akiva and Michel Bierlaire.
 - International ELMI Conference, *Securing Skilled Workforces in Europe*, Brussels, October 2024. Participant.
 - Google Data Analytics Professional Certificate (2023) and IBM Data Science Professional Certificate (2020).
 - Member of the Society for Social Choice and Welfare and the Society for Research on Welfare and Policy.

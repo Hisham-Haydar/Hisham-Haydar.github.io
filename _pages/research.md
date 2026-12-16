@@ -27,9 +27,11 @@ A household survey records the job someone holds, but rarely the jobs they could
 
 *Work in progress with Nizamul Islam*
 
-Luxembourg automatically indexes wages, pensions and many benefits to prices. Income tax brackets change by law. When both change in the same year, how much of a tax cut compensates households for the extra tax they would have paid as their nominal incomes rose?
+Luxembourg automatically indexes wages, pensions and most social benefits to prices. Income tax brackets change only by law. To measure fiscal drag from the 2025 index adjustment, we compare the income tax due under unchanged brackets with the tax households would owe if the brackets rose in line with indexed incomes.
 
-We use EUROMOD and Luxembourg EU-SILC data to simulate eight combinations of automatic indexation, income tax reform and other policy changes. A Shapley decomposition separates their contributions to changes in disposable income, poverty and inequality. We also distinguish compensation for fiscal drag from structural changes to the tax schedule. We hold household behaviour fixed throughout.
+We use EUROMOD and Luxembourg EU-SILC data to simulate eight combinations of automatic indexation, income tax reform and other measures. A Shapley decomposition separates their contributions to changes in disposable income, poverty and inequality. We hold household behaviour fixed throughout.
+
+**Main finding.** In our simulations, raising all income tax thresholds by the same percentage accounts for about three-quarters of the tax cut from the 2025 bracket reform. New rules account for the remaining quarter, mainly through changes for taxpayers in class 1a.
 
 ## Welfare measurement
 

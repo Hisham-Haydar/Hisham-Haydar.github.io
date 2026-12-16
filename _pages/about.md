@@ -24,6 +24,6 @@ Two people work full time. One turned down a part-time job. The other never had 
 
 ## Other research
 
-With Nizamul Islam, I study how automatic indexation and changes to income tax brackets interact in Luxembourg’s 2025 tax-benefit package. [Read about our work in progress](/research/#luxembourg-policy-research).
+With Nizamul Islam, I study Luxembourg’s 2025 tax-benefit package. In our simulations, raising all income tax thresholds by the same percentage accounts for about three-quarters of the tax cut from the bracket reform. [Read about our work in progress](/research/#luxembourg-policy-research).
 
 With François Maniquet, I study how to compare well-being when people differ in the jobs they can perform and in what each job pays. [Read about our work on welfare measurement](/research/#welfare-measurement).
