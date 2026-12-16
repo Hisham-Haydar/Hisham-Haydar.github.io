@@ -22,6 +22,6 @@ I have served as a Senior Lecturer in the Department of Applied Statistics and D
 - Microeconomics
 - Macroeconomics
 
-## Other Teaching
+## Econometrics tutoring
 
-Since 2011, I have also taught and coordinated private educational services in economics, econometrics, quantitative methods, and data analysis.
+In 2011, I co-founded a tutoring service in Beirut. I have recruited and trained tutors and coordinated teaching in economics and quantitative methods. I teach econometrics using Stata and help students construct samples, check survey weights and interpret regression results.

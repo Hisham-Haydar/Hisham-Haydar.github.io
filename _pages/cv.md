@@ -9,104 +9,60 @@ redirect_from:
 
 [Download the full CV (PDF)](/files/Hisham_Haydar_CV.pdf){: .btn .btn--primary}
 
-*Last updated: August 2026.*
+*Updated December 2026*
 
-## Academic Appointments
+## Appointments
 
-**Doctoral Researcher, Luxembourg Institute of Socio-Economic Research (LISER)**  
-*September 2023–present*  
-Doctoral research within the FNR-funded UNSASSUB project.
+**Doctoral Researcher, Luxembourg Institute of Socio-Economic Research (LISER)**<br>
+September 2023–present<br>
+Living Conditions Department, FNR-funded UNSASSUB project. I analyse labour supply and income distribution using individual and household survey data.
 
-**Senior Lecturer, Department of Applied Statistics and Digital Technologies, Mari State University**  
-*September 2022–present*
+**Senior Lecturer, Mari State University**<br>
+September 2022–present<br>
+Department of Applied Statistics and Digital Technologies.
+
+**Research Assistant, HSE University, Moscow**<br>
+2021–2022<br>
+Department of Theoretical Economics. I contributed to *Sectarian Aid, Sanctions, and Subnational Development* by Cemal Eren Arbatli and David Gomtsyan.
 
 ## Education
 
-**PhD in Economics, University of Luxembourg**  
-*2023–present; expected completion 2027*  
-Supervisor: François Maniquet.
+- **PhD in Economics**, University of Luxembourg, 2023–present. Expected defence in June 2027. Supervised by François Maniquet.
+- **MSc in Economics**, HSE University, Moscow, 2018–2021. Thesis on the economic impacts of forced migration (9/10).
+- **BSc in Business Administration**, Lebanese University, Beirut, 2005–2010.
 
-**MSc in Economics, HSE University, Moscow**  
-*2018–2021*  
-Thesis: “Economic Impacts of Forced Migration.” Grade: 9/10.
+## Data and methods
 
-**BSc in Business Administration, Lebanese University, Beirut**  
-*2005–2010*
+I work with French and Luxembourg EU-SILC microdata, using Stata and Python for data analysis and EUROMOD to simulate taxes and benefits. My methods include structural discrete-choice estimation, survey weighting, bootstrap inference, and Owen and Shapley decompositions of distributional changes.
 
-## Research Interests
+I also use R, SQL, MATLAB, Biogeme, EViews, IBM SPSS, Tableau, Git, GitHub and LaTeX.
 
-Labour economics; public economics; social choice and welfare economics; structural discrete-choice labour supply; heterogeneous job opportunities; money-metric well-being; inequality decomposition; optimal taxation; tax-benefit microsimulation.
+## Research papers
 
-## Working Papers
-
-### Unequal Job Opportunities and Well-Being Inequality: A Latent-Jobs Structural Decomposition
-
-**Solo-authored · Job Market Paper · Work in progress**
-
-Develops and estimates a latent-jobs structural labour-supply model to measure money-metric well-being and quantify how inequality is attributable to unequal access and job opportunities, ability or wage technology, and heterogeneous preferences.
-
-### Jobs and Well-Being Measurement
-
-**With François Maniquet · Work in progress**
-
-Reformulates welfare measurement when labour supply is a choice among jobs rather than continuous hours; separates ability sets from job-specific income profiles; and derives impossibility and characterisation results under compensation and responsibility axioms.
-
-### Decomposing Indexation and Tax Reform: Evidence from Luxembourg’s 2025 Tax-Benefit Package
-
-**With Nizamul Islam · Work in progress**
-
-Uses static EUROMOD microsimulation and an exact Shapley decomposition across eight scenarios to identify the contributions of indexation, personal-income-tax bracket reform, and targeted reforms to disposable income, poverty, inequality, and household incidence.
+- [Unequal Job Opportunities and Well-Being Inequality: A Latent-Jobs Structural Decomposition](/research/#job-market-paper) — Sole-authored job market paper, work in progress.
+- [Decomposing Indexation and Tax Reform: Evidence from Luxembourg’s 2025 Tax-Benefit Package](/research/#luxembourg-policy-research) — Work in progress with Nizamul Islam.
+- [Jobs and Well-Being Measurement](/research/#welfare-measurement) — Work in progress with François Maniquet.
 
 ## Selected Presentations
 
-- **2026:** “Unequal Job Opportunities and Well-Being Inequality: A Latent-Jobs Structural Decomposition,” DSEFM PhD Workshop, University of Luxembourg, 17 September. *Forthcoming.*
-- **2026:** “Jobs and Well-Being Measurement,” Second International Conference on Inequalities and Opportunities, University of Bari Aldo Moro, 25–26 June. With François Maniquet.
-- **2026:** “Decomposing Indexation and Tax Reform: Evidence from Luxembourg’s 2025 Tax-Benefit Package,” First Summer School on Inequalities and Opportunities, Bari, 23–25 June. Poster presentation; with Nizamul Islam.
-- **2026:** “Jobs and Well-Being Measurement,” 18th Meeting of the Society for Social Choice and Welfare, University of Tokyo, 13–16 June. With François Maniquet.
-- **2025:** “Welfare, Jobs, and Optimal Redistribution: Bridging Discrete Choice and Income Tax Theories,” 2nd Welfare & Policy Conference, Bordeaux School of Economics, 5–6 May. With François Maniquet.
+- **June 2026** — Oral presentation at the Second International Conference on Inequalities and Opportunities, University of Bari Aldo Moro, Italy.
+- **June 2026** — *Decomposing Indexation and Tax Reform*, with Nizamul Islam. Poster at the First Summer School on Inequalities and Opportunities, Bari, Italy.
+- **June 2026** — *Jobs and Well-Being Measurement*, with François Maniquet. 18th Meeting of the Society for Social Choice and Welfare, University of Tokyo, Japan.
+- **May 2025** — *Welfare, Jobs, and Optimal Redistribution: Bridging Discrete Choice and Income Tax Theories*, with François Maniquet. 2nd Welfare & Policy Conference, Bordeaux School of Economics, France.
 
-## Teaching Experience
+## Teaching and tutoring
 
-**Senior Lecturer, Mari State University**  
-*September 2022–present*
+At Mari State University I have taught advanced econometrics, data analysis in Python, machine learning, economics, decision-making under risk and research methods. I also co-founded a tutoring service in Beirut, where I teach econometrics using Stata and advise students on empirical projects.
 
-Current and recent courses: Economic Security and Risks; Mathematical Methods of Decision-Making under Risk; Data Analysis in Python; Research Seminar; Digital Culture.
+[Teaching experience and courses](/teaching/)
 
-Previously taught: Advanced Econometrics; Machine Learning; Microeconomics and Macroeconomics.
+## Training and professional activities
 
-**Co-founder and Tutor Coordinator, private educational services**  
-*2011–present*
-
-Teaching and coordination in economics, econometrics, quantitative methods, and data analysis.
-
-## Research Experience
-
-**Research Assistant, Department of Theoretical Economics, HSE University**  
-*2021–2022*
-
-Contributed to “Sectarian Aid, Sanctions, and Subnational Development” by Cemal Eren Arbatli and David Gomtsyan.
-
-## Advanced Training and Selected Participation
-
-- **Discrete Choice Analysis: Predicting Individual Behavior and Market Demand**, EPFL, Lausanne, 11–15 February 2024. Advanced intensive course by Moshe Ben-Akiva and Michel Bierlaire.
-- **International ELMI Conference, “Securing Skilled Workforces in Europe,”** Brussels, 1–2 October 2024. Participant.
-
-## Technical Skills
-
-- **Programming and computation:** Python, R, MATLAB, SQL
-- **Econometrics and microsimulation:** Stata, EUROMOD, Biogeme
-- **Other analytical tools:** EViews, IBM SPSS, Tableau
-- **Reproducible research:** LaTeX, Git/GitHub
+- *Discrete Choice Analysis: Predicting Individual Behavior and Market Demand*, EPFL, Lausanne, February 2024. Intensive course with Moshe Ben-Akiva and Michel Bierlaire.
+- International ELMI Conference, *Securing Skilled Workforces in Europe*, Brussels, October 2024. Participant.
+- Google Data Analytics Professional Certificate (2023) and IBM Data Science Professional Certificate (2020).
+- Member of the Society for Social Choice and Welfare and the Society for Research on Welfare and Policy.
 
 ## Languages
 
-Arabic: native · English: fluent · Russian: fluent · French: fluent  
-Spanish: basic reading and conversational proficiency
-
-## Professional Memberships
-
-Society for Social Choice and Welfare (SSCW) · Society for Research on Welfare and Policy (WAP)
-
-## Certifications
-
-Google Data Analytics Professional Certificate, January 2023 · IBM Data Science Professional Certificate, September 2020
+I speak Arabic natively and English, French and Russian fluently. I have basic reading and conversational skills in Spanish.

@@ -7,11 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in Economics at the University of Luxembourg and a doctoral researcher at the Luxembourg Institute of Socio-Economic Research (LISER). My research lies at the intersection of labour economics, public economics, social choice and welfare economics.
+I am a PhD candidate in Economics at the University of Luxembourg and a doctoral researcher in the Living Conditions Department at the Luxembourg Institute of Socio-Economic Research (LISER).
 
-I develop structural discrete-choice labour-supply models to study how heterogeneous job opportunities and preferences shape individual choices and money-metric well-being inequality. My main empirical project models labour supply as a choice among latent job packages and quantifies the model-based contributions of access to jobs, earning capacity, and preferences to inequality in well-being.
-
-My other work develops the axiomatic foundations of well-being measurement when people choose among jobs rather than continuous working hours, and uses EUROMOD microsimulation to evaluate the distributional effects of tax-benefit reforms.
+I study labour supply and inequality. My research asks how the jobs people can find, the wages employers offer and the tax and benefit system shape household well-being. I combine structural models of job choice with household survey data from France and Luxembourg.
 
 [Research](/research/){: .btn .btn--primary}
 [Download CV](/files/Hisham_Haydar_CV.pdf){: .btn .btn--inverse}
@@ -20,6 +18,12 @@ My other work develops the axiomatic foundations of well-being measurement when 
 
 ### Unequal Job Opportunities and Well-Being Inequality: A Latent-Jobs Structural Decomposition
 
-This paper develops and estimates a structural labour-supply model in which individuals choose among latent job packages and face heterogeneous opportunity environments. It constructs money-metric measures of well-being and studies how inequality is attributable to access to jobs, ability or wage technology, and preferences.
+Two people work full time. One turned down a part-time job. The other never had that option. How much does unequal access to different kinds of work contribute to inequality in well-being? I study this question for single adults and couples in France and compare the results with what we learn from disposable income alone.
 
-[Read more](/research/#job-market-paper){: .btn .btn--small}
+[Model, data and decomposition](/research/#job-market-paper)
+
+## Other research
+
+With Nizamul Islam, I study how automatic indexation and changes to income tax brackets interact in Luxembourg’s 2025 tax-benefit package. [Read about our work in progress](/research/#luxembourg-policy-research).
+
+With François Maniquet, I study how to compare well-being when people differ in the jobs they can perform and in what each job pays. [Read about our work on welfare measurement](/research/#welfare-measurement).
