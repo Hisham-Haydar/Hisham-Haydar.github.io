@@ -9,7 +9,7 @@ redirect_from:
 
 I am a PhD candidate in Economics at the University of Luxembourg and a doctoral researcher in the Living Conditions Department at the Luxembourg Institute of Socio-Economic Research (LISER).
 
-I study labour supply and inequality. My research asks how the jobs people can find, the wages employers offer and the tax and benefit system shape household well-being. I combine structural models of job choice with household survey data from France and Luxembourg.
+I study labour supply and inequality. My research asks how the jobs people can find, the wages employers offer and the tax and benefit system shape household well-being. I use structural models of job choice and household survey data from France, Belgium and Luxembourg.
 
 [Research](/research/){: .btn .btn--primary}
 [Download CV](/files/Hisham_Haydar_CV.pdf){: .btn .btn--inverse}
@@ -26,4 +26,6 @@ Two people work full time. One turned down a part-time job. The other never had 
 
 With Nizamul Islam, I study Luxembourg’s 2025 tax-benefit package. In our simulations, raising all income tax thresholds by the same percentage accounts for about three-quarters of the tax cut from the bracket reform. [Read about our work in progress](/research/#luxembourg-policy-research).
 
-With François Maniquet, I study how to compare well-being when people differ in the jobs they can perform and in what each job pays. [Read about our work on welfare measurement](/research/#welfare-measurement).
+With François Maniquet, I study whether the expectation that men should earn more than their partners influences how Belgian couples divide paid work. [Read about the breadwinner norm](/research/#the-breadwinner-norm).
+
+In a separate paper with François, I study how to compare well-being when people differ in the jobs they can perform and in what each job pays. [Read about our work on welfare measurement](/research/#welfare-measurement).

@@ -33,6 +33,16 @@ We use EUROMOD and Luxembourg EU-SILC data to simulate eight combinations of aut
 
 **Main finding.** In our simulations, raising all income tax thresholds by the same percentage accounts for about three-quarters of the tax cut from the 2025 bracket reform. New rules account for the remaining quarter, mainly through changes for taxpayers in class 1a.
 
+## The breadwinner norm
+
+### The Breadwinner Norm, the Earning Gap and Well-Being
+
+*Work in progress with François Maniquet*
+
+If a husband earns more than his wife, what can we infer about their relative well-being? We study how couples choose jobs when either partner may incur an identity cost if the wife earns more than her husband. In one case we study, the husband takes a better-paid but more arduous job. He earns more than his wife, yet is worse off than he would have been without the norm.
+
+We study how couples in Belgium choose among jobs with different hours and wages. Using Belgian EU-SILC data for 2016–2019, we estimate a joint labour supply model that allows partners to face different job opportunities. In the model, couples may value a job combination differently when the woman earns more than 55% of their combined pre-tax earnings. We simulate how the earnings gap changes when we remove this comparison and keep the job offers fixed.
+
 ## Welfare measurement
 
 ### Jobs and Well-Being Measurement
@@ -43,6 +53,7 @@ How should we compare well-being when people differ in the jobs they can perform
 
 ## Selected Presentations
 
+- **12–13 November 2026** — *The Breadwinner Norm, the Earning Gap and Well-Being*, joint poster with François Maniquet at the [Identity and Policy Design workshop](https://uclouvain.be/en/research-institutes/lidam/core/identity-and-policy-design-workshop), CORE 60, LIDAM, UCLouvain, Louvain-la-Neuve, Belgium.
 - **June 2026** — Oral presentation at the Second International Conference on Inequalities and Opportunities, University of Bari Aldo Moro, Italy.
 - **June 2026** — *Decomposing Indexation and Tax Reform*, with Nizamul Islam. Poster at the First Summer School on Inequalities and Opportunities, Bari, Italy.
 - **June 2026** — *Jobs and Well-Being Measurement*, with François Maniquet. 18th Meeting of the Society for Social Choice and Welfare, University of Tokyo, Japan.
